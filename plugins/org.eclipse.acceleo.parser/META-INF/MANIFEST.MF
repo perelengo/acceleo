@@ -3,8 +3,8 @@ Bundle-ManifestVersion: 2
 Eclipse-LazyStart: true
 Bundle-Name: %pluginName
 Bundle-Vendor: %providerName
-Bundle-Version: 3.7.12.qualifier
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-Version: 3.7.17.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-1.6
 Bundle-SymbolicName: org.eclipse.acceleo.parser;singleton:=true
 Bundle-ActivationPolicy: lazy
 Bundle-Localization: plugin
@@ -44,5 +44,5 @@ Export-Package: org.eclipse.acceleo.internal.compatibility.parser.ast.ocl.enviro
    org.eclipse.emf.ecore.resource,
    org.eclipse.acceleo.common.interpreter,
    com.google.common.collect"
-Import-Package: com.google.common.base;version="[27.0.0,30.2.0)",
- com.google.common.collect;version="[27.0.0,30.2.0)"
+Import-Package: com.google.common.base;version="[27.0.0,34.0.0)",
+ com.google.common.collect;version="[27.0.0,34.0.0)"
